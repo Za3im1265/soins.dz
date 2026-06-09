@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soins à Domicile — Infirmier diplômé à Alger</title>
+  <meta name="description" content="Infirmier diplômé, je vous propose des soins infirmiers à domicile à Alger avec sérieux, professionnalisme et discrétion. Pansements, accompagnement des personnes âgées, soins post-opératoires." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --ink: #15323a;
+      --muted: #5b6e75;
+      --line: #e1ddd2;
+      --accent: #1f7a6b;
+      --accent-dark: #155a4f;
+      --accent-soft: #d6ebe4;
+      --warm: #c98a5b;
+      --warm-soft: #f5e4d4;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+    /* NAV */
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: saturate(140%) blur(10px);
+      background: rgba(246, 244, 239, 0.88);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; max-width: 1140px; margin: 0 auto;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: 'Fraunces', serif; font-weight: 600; font-size: 18px; color: var(--ink); }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 12px;
+      background: var(--accent); color: white;
+      display: grid; place-items: center;
+    }
+    .nav-links { display: flex; gap: 28px; font-size: 15px; }
+    .nav-links a { color: var(--ink); }
+    .nav-cta {
+      background: var(--ink); color: white; padding: 11px 20px; border-radius: 999px;
+      font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .nav-cta:hover { background: var(--accent); text-decoration: none; color: white; }
+    @media (max-width: 820px) { .nav-links { display: none; } }
+
+    /* HERO */
+    .hero {
+      padding: 90px 0 80px;
+      background:
+        radial-gradient(700px 400px at 100% 0%, var(--accent-soft) 0%, transparent 55%),
+        radial-gradient(500px 300px at 0% 100%, var(--warm-soft) 0%, transparent 55%);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 60px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent-soft); color: var(--accent-dark);
+      padding: 7px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .eyebrow::before { content: "●"; font-size: 8px; color: var(--accent); }
+    .hero h1 { font-size: clamp(38px, 5.4vw, 60px); margin-bottom: 24px; }
+    .hero h1 em { font-style: italic; color: var(--accent); }
+    .hero p { font-size: 18px; color: var(--muted); max-width: 540px; margin: 0 0 32px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 26px; border-radius: 999px; font-weight: 500; font-size: 15px;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      cursor: pointer; border: none; font-family: inherit;
+    }
+    .btn-primary { background: var(--accent); color: white; }
+    .btn-primary:hover { background: var(--accent-dark); text-decoration: none; transform: translateY(-1px); }
+    .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+    .btn-ghost:hover { border-color: var(--ink); text-decoration: none; }
+    .hero-trust {
+      display: flex; gap: 32px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line);
+      font-size: 14px; color: var(--muted);
+    }
+    .hero-trust strong { display: block; font-size: 22px; color: var(--ink); font-family: 'Fraunces', serif; font-weight: 600; }
+
+    /* HERO IMAGE / CARD */
+    .hero-card {
+      position: relative; aspect-ratio: 4/5; border-radius: 28px; overflow: hidden;
+      background: linear-gradient(135deg, #c4dcd3 0%, #f3d9bf 100%);
+      box-shadow: 0 30px 60px -20px rgba(21, 50, 58, 0.3);
+    }
+    .hero-card svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero-badges {
+      position: absolute; top: 20px; left: 20px;
+      background: rgba(255,255,255,0.95); border-radius: 14px; padding: 12px 16px;
+      display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500;
+      box-shadow: 0 8px 20px -8px rgba(0,0,0,0.15);
+    }
+    .hero-badges .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+    .floating {
+      position: absolute; left: 20px; bottom: 20px; right: 20px;
+      background: white; border-radius: 16px; padding: 18px 20px;
+      box-shadow: 0 14px 30px -10px rgba(0,0,0,0.18);
+      display: flex; align-items: center; gap: 14px;
+    }
+    .floating-icon {
+      width: 46px; height: 46px; border-radius: 12px; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
+    }
+    .floating-text small { color: var(--muted); font-size: 12px; display: block; }
+    .floating-text strong { font-size: 15px; }
+
+    /* SECTION SHELL */
+    section { padding: 90px 0; }
+    .section-head { max-width: 680px; margin-bottom: 56px; }
+    .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-head h2 { font-size: clamp(32px, 4vw, 46px); margin-bottom: 18px; }
+    .section-head p { color: var(--muted); font-size: 17px; margin: 0; }
+    .eyebrow-sm {
+      display: inline-block; color: var(--accent); font-size: 13px; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px;
+    }
+
+    /* SERVICES */
+    .services { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .service {
+      padding: 32px 28px; border: 1px solid var(--line); border-radius: 20px;
+      background: var(--bg); transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 20px 40px -20px rgba(31, 122, 107, 0.25); }
+    .service-icon {
+      width: 52px; height: 52px; border-radius: 14px; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; margin-bottom: 22px;
+    }
+    .service h3 { font-size: 20px; margin-bottom: 10px; }
+    .service p { color: var(--muted); font-size: 15px; margin: 0; }
+    .service ul { list-style: none; padding: 0; margin: 14px 0 0; }
+    .service li {
+      color: var(--muted); font-size: 14px; padding: 4px 0;
+      display: flex; align-items: flex-start; gap: 8px;
+    }
+    .service li::before {
+      content: "✓"; color: var(--accent); font-weight: 700; flex-shrink: 0; margin-top: 1px;
+    }
+    @media (max-width: 920px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 620px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* VALUES / WHY */
+    .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .value {
+      padding: 28px 24px; border-radius: 20px; background: var(--card);
+      border: 1px solid var(--line); text-align: left;
+    }
+    .value-icon {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; margin-bottom: 18px;
+    }
+    .value h3 { font-size: 18px; margin-bottom: 6px; }
+    .value p { color: var(--muted); font-size: 14px; margin: 0; }
+    @media (max-width: 920px) { .values-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 540px) { .values-grid { grid-template-columns: 1fr; } }
+
+    /* ABOUT */
+    .about { background: var(--ink); color: white; }
+    .about .section-head h2 { color: white; }
+    .about .section-head p { color: rgba(255,255,255,0.7); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-img {
+      aspect-ratio: 4/5; border-radius: 24px; overflow: hidden; position: relative;
+      background: linear-gradient(135deg, #c4dcd3 0%, #f3d9bf 100%);
+    }
+    .about-img svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .about p { color: rgba(255,255,255,0.78); font-size: 17px; margin: 0 0 18px; }
+    .credentials { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 32px; }
+    .cred { display: flex; align-items: center; gap: 12px; font-size: 14px; color: rgba(255,255,255,0.9); }
+    .cred-check {
+      width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: white;
+      display: grid; place-items: center; font-size: 12px; flex-shrink: 0; font-weight: 700;
+    }
+    @media (max-width: 880px) { .about-grid { grid-template-columns: 1fr; } }
+
+    /* ENGAGEMENT */
+    .engage { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .engage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .engage-card {
+      padding: 32px; border: 1px solid var(--line); border-radius: 22px; background: var(--bg);
+    }
+    .engage-card h3 { font-size: 22px; margin-bottom: 12px; }
+    .engage-card p { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
+    .engage-list { list-style: none; padding: 0; margin: 0; }
+    .engage-list li {
+      padding: 10px 0; border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--ink);
+    }
+    .engage-list li:last-child { border-bottom: none; }
+    .engage-list .check {
+      width: 24px; height: 24px; border-radius: 8px; background: var(--accent); color: white;
+      display: grid; place-items: center; font-size: 13px; flex-shrink: 0; font-weight: 700;
+    }
+    @media (max-width: 820px) { .engage-grid { grid-template-columns: 1fr; } }
+
+    /* TESTIMONIALS */
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .testi {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 20px; padding: 28px;
+    }
+    .testi-stars { color: var(--warm); margin-bottom: 16px; font-size: 14px; letter-spacing: 2px; }
+    .testi blockquote { margin: 0 0 24px; font-family: 'Fraunces', serif; font-size: 17px; line-height: 1.5; color: var(--ink); }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar {
+      width: 42px; height: 42px; border-radius: 50%; background: var(--accent);
+      color: white; display: grid; place-items: center; font-weight: 600; font-size: 14px;
+    }
+    .testi-author small { color: var(--muted); display: block; font-size: 13px; }
+    @media (max-width: 880px) { .testi-grid { grid-template-columns: 1fr; } }
+
+    /* CONTACT */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+    .contact-info { display: flex; flex-direction: column; gap: 16px; }
+    .contact-row {
+      display: flex; align-items: center; gap: 16px; padding: 20px;
+      border: 1px solid var(--line); border-radius: 16px; background: var(--card);
+    }
+    .contact-icon {
+      width: 46px; height: 46px; border-radius: 12px; background: var(--accent-soft);
+      color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
+    }
+    .contact-row small { color: var(--muted); display: block; font-size: 13px; margin-bottom: 2px; }
+    .contact-row a, .contact-row span.txt { font-size: 16px; font-weight: 500; color: var(--ink); }
+    form { display: flex; flex-direction: column; gap: 14px; }
+    form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    input, textarea, select {
+      width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px;
+      background: var(--card); font-family: inherit; font-size: 15px; color: var(--ink);
+    }
+    input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    textarea { min-height: 130px; resize: vertical; }
+    form button { width: 100%; justify-content: center; padding: 16px; font-size: 16px; }
+    @media (max-width: 880px) { .contact-grid { grid-template-columns: 1fr; } form .row { grid-template-columns: 1fr; } }
+
+    /* FOOTER */
+    footer { padding: 56px 0 40px; border-top: 1px solid var(--line); background: var(--bg); }
+    .footer-inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+    .footer-col h4 { font-family: 'Inter', sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 16px; font-weight: 600; }
+    .footer-col p, .footer-col a { color: var(--muted); font-size: 14px; line-height: 1.7; display: block; margin: 0; }
+    .footer-col a:hover { color: var(--accent); }
+    .footer-brand { display: flex; align-items: center; gap: 10px; font-family: 'Fraunces', serif; font-size: 18px; font-weight: 600; color: var(--ink); margin-bottom: 12px; }
+    .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 720px) { .footer-inner { grid-template-columns: 1fr; gap: 28px; } }
+
+    /* FORM SUCCESS */
+    .form-success {
+      display: none; padding: 14px 16px; background: var(--accent-soft); color: var(--accent-dark);
+      border-radius: 12px; text-align: center; font-weight: 500;
+    }
+    .form-success.show { display: block; }
+
+    /* ANIMATION */
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+      .fade-up.in { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </div>
+        <span>Soins à Domicile</span>
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#values">Engagement</a>
+        <a href="#about">À propos</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="tel:+213000000000">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        Appeler
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Infirmier diplômé · Disponible 7j/7 à Alger</span>
+        <h1>Des soins infirmiers <em>à domicile</em>, avec sérieux et discrétion.</h1>
+        <p>Je me déplace chez vous pour prodiguer des soins de qualité dans le confort de votre foyer. Votre santé et votre confort sont ma priorité.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Prendre rendez-vous →</a>
+          <a href="tel:+213000000000" class="btn btn-ghost">Appeler maintenant</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>Diplômé</strong>Infirmier d'État</div>
+          <div><strong>7j/7</strong>Disponibilité</div>
+          <div><strong>À domicile</strong>Alger et environs</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a8c9bd"/>
+              <stop offset="1" stop-color="#e8c9a8"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#g1)"/>
+          <!-- Abstract caring scene -->
+          <circle cx="200" cy="180" r="68" fill="#fff" opacity="0.85"/>
+          <path d="M 50 420 Q 200 360 350 420 L 350 500 L 50 500 Z" fill="#fff" opacity="0.7"/>
+          <!-- medical cross -->
+          <rect x="180" y="100" width="40" height="40" rx="8" fill="#1f7a6b" opacity="0.95"/>
+          <rect x="195" y="92" width="10" height="56" rx="3" fill="#fff"/>
+          <rect x="172" y="115" width="56" height="10" rx="3" fill="#fff"/>
+          <!-- caring hand -->
+          <path d="M 90 300 q 30 -10 60 0 l 0 30 l 80 0 q 30 0 30 25 l 0 50 l -180 0 z" fill="#f4d4b8" opacity="0.9"/>
+        </svg>
+        <div class="hero-badges">
+          <div class="dot"></div>
+          Disponible aujourd'hui
+        </div>
+        <div class="floating">
+          <div class="floating-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <div class="floating-text">
+            <small>Déplacement à domicile</small>
+            <strong>Sur rendez-vous · 7j/7</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow-sm">Mes services</span>
+        <h2>Des soins adaptés à chaque situation</h2>
+        <p>Qu'il s'agisse de soins techniques, d'accompagnement quotidien ou de garde de nuit, j'interviens avec la même exigence professionnelle pour vous et vos proches.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h3>Soins infirmiers à domicile</h3>
+          <p>Tous types de soins infirmiers prodigués chez vous avec sérieux, professionnalisme et discrétion.</p>
+          <ul>
+            <li>Injections et perfusions</li>
+            <li>Prise de sang à domicile</li>
+            <li>Suivi des constantes</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Z"/><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+          </div>
+          <h3>Pansements simples et complexes</h3>
+          <p>Soins de plaies et pansements réalisés dans le respect des protocoles médicaux et de l'hygiène.</p>
+          <ul>
+            <li>Pansements post-opératoires</li>
+            <li>Plaies chroniques (escarres, ulcères)</li>
+            <li>Suivi de cicatrisation</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          </div>
+          <h3>Accompagnement des personnes âgées</h3>
+          <p>Présence bienveillante et assistance pour le confort physique et moral de vos aînés.</p>
+          <ul>
+            <li>Présence et surveillance</li>
+            <li>Aide au quotidien</li>
+            <li>Écoute et compagnie</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11H1l8-8 8 8h-8m0 0v12"/></svg>
+          </div>
+          <h3>Soins post-opératoires</h3>
+          <p>Accompagnement complet après une hospitalisation : soins, médicaments, surveillance de la récupération.</p>
+          <ul>
+            <li>Suivi des prescriptions</li>
+            <li>Prévention des infections</li>
+            <li>Conseils de convalescence</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Assistance de jour et de nuit</h3>
+          <p>Garde à domicile pour assurer la sécurité et le confort de vos proches, 24h/24 si nécessaire.</p>
+          <ul>
+            <li>Garde de nuit</li>
+            <li>Surveillance continue</li>
+            <li>Intervention rapide</li>
+          </ul>
+        </div>
+        <div class="service">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/></svg>
+          </div>
+          <h3>Suivi des maladies chroniques</h3>
+          <p>Accompagnement régulier pour les patients atteints de diabète, hypertension, et autres pathologies.</p>
+          <ul>
+            <li>Éducation thérapeutique</li>
+            <li>Suivi glycémique / tension</li>
+            <li>Coordinations avec le médecin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow-sm">Mon engagement</span>
+        <h2>Prendre soin, c'est plus qu'un métier</h2>
+        <p>Parce que le bien-être ne se limite pas aux soins, j'accorde une grande importance à l'écoute, au dialogue et à la qualité de vie de mes patients.</p>
+      </div>
+      <div class="values-grid">
+        <div class="value">
+          <div class="value-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+          </div>
+          <h3>Sérieux</h3>
+          <p>Une pratique rigoureuse conforme aux protocoles médicaux et aux règles d'hygiène.</p>
+        </div>
+        <div class="value">
+          <div class="value-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Professionnalisme</h3>
+          <p>Un diplôme d'État, une formation continue, et le respect de l'éthique soignante.</p>
+        </div>
+        <div class="value">
+          <div class="value-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Discrétion</h3>
+          <p>Confidentialité absolue sur l'état de santé et la vie privée de chaque patient.</p>
+        </div>
+        <div class="value">
+          <div class="value-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Bienveillance</h3>
+          <p>Une présence attentive, douce et respectueuse de la dignité de chacun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENT / WHY US -->
+  <section id="engagement" class="engage">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow-sm">Pourquoi me choisir</span>
+        <h2>Un accompagnement complet, à votre service</h2>
+      </div>
+      <div class="engage-grid">
+        <div class="engage-card">
+          <h3>Pour les patients</h3>
+          <p>Un soin professionnel dispensé dans le confort et l'intimité de votre domicile, sans déplacement ni stress.</p>
+          <ul class="engage-list">
+            <li><span class="check">✓</span> Déplacement à domicile sur rendez-vous</li>
+            <li><span class="check">✓</span> Soins personnalisés et adaptés</li>
+            <li><span class="check">✓</span> Disponibilité 7j/7</li>
+            <li><span class="check">✓</span> Suivi régulier de l'évolution</li>
+          </ul>
+        </div>
+        <div class="engage-card">
+          <h3>Pour les familles</h3>
+          <p>Une présence rassurante pour vos proches âgés ou en convalescence, avec un lien direct et transparent.</p>
+          <ul class="engage-list">
+            <li><span class="check">✓</span> Compagnie pour rompre l'isolement</li>
+            <li><span class="check">✓</span> Assistance jour et nuit</li>
+            <li><span class="check">✓</span> Ambiance chaleureuse et rassurante</li>
+            <li><span class="check">✓</span> Communication régulière avec la famille</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow-sm" style="color: var(--accent-soft);">À propos</span>
+        <h2 style="color: white; margin-bottom: 24px;">Infirmier diplômé à votre service</h2>
+        <p>Infirmier d'État diplômé, je me suis spécialisé dans les soins à domicile pour offrir à mes patients une alternative humaine et chaleureuse à l'hôpital.</p>
+        <p>Chaque intervention est pensée pour respecter votre rythme, votre dignité et votre intimité. Je crois profondément que prendre soin de nos aînés, c'est préserver leur dignité et leur sourire.</p>
+        <div class="credentials">
+          <div class="cred"><div class="cred-check">✓</div>Diplôme d'État infirmier</div>
+          <div class="cred"><div class="cred-check">✓</div>Expérience hospitalière</div>
+          <div class="cred"><div class="cred-check">✓</div>Formé aux soins à domicile</div>
+          <div class="cred"><div class="cred-check">✓</div>Discret et bienveillant</div>
+        </div>
+      </div>
+      <div class="about-img">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e8c9a8"/>
+              <stop offset="1" stop-color="#a8c9bd"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#g2)"/>
+          <!-- friendly nurse silhouette -->
+          <circle cx="200" cy="170" r="65" fill="#f4d4b8"/>
+          <path d="M 100 500 Q 100 280 200 280 Q 300 280 300 500 Z" fill="#ffffff" opacity="0.92"/>
+          <path d="M 165 145 L 165 120 Q 165 108 177 108 L 223 108 Q 235 108 235 120 L 235 145" fill="#ffffff"/>
+          <rect x="194" y="130" width="12" height="22" rx="3" fill="#1f7a6b"/>
+          <rect x="183" y="135" width="34" height="12" rx="3" fill="#1f7a6b"/>
+          <!-- stethoscope suggestion -->
+          <path d="M 160 230 Q 140 270 170 320 L 200 340" fill="none" stroke="#1f7a6b" stroke-width="3" opacity="0.7"/>
+          <circle cx="200" cy="345" r="8" fill="#1f7a6b" opacity="0.7"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="temoignages">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow-sm">Témoignages</span>
+        <h2>Ce que disent les familles</h2>
+        <p>La confiance des familles qui m'ont confié leurs proches est ma plus grande fierté.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>« Un infirmier très professionnel et à l'écoute. Il a pris soin de mon père avec beaucoup de douceur et de patience. Je le recommande vivement. »</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar">FB</div>
+            <div><strong>Famille B.</strong><small>Alger</small></div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>« Sérieux, ponctuel et très discret. Il a su gagner la confiance de ma maman âgée. Un grand soulagement pour toute la famille. »</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar">MK</div>
+            <div><strong>Mme K.</strong><small>Hussein Dey</small></div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="testi-stars">★★★★★</div>
+          <blockquote>« Après mon opération, il est venu chaque jour pour les pansements et le suivi. Une vraie présence rassurante, je n'ai jamais été aussi bien suivie. »</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar">AH</div>
+            <div><strong>M. A. H.</strong><small>Bouzareah</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow-sm">Contact</span>
+        <h2 style="margin: 12px 0 18px;">Contactez-moi pour plus d'informations</h2>
+        <p style="color: var(--muted); font-size: 17px; margin-bottom: 32px;">Pour toute information ou prise de rendez-vous, n'hésitez pas à me contacter. Votre santé et votre confort sont ma priorité.</p>
+        <div class="contact-info">
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            </div>
+            <div><small>Téléphone</small><a href="tel:+213000000000">+213 0 00 00 00 00</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div><small>WhatsApp</small><a href="https://wa.me/213000000000">Envoyer un message</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div><small>Zone d'intervention</small><span class="txt">Alger et environs</span></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div><small>Disponibilité</small><span class="txt">7j/7 · Sur rendez-vous</span></div>
+          </div>
+        </div>
+      </div>
+      <form id="contactForm">
+        <div class="row">
+          <input type="text" name="name" placeholder="Votre nom" required />
+          <input type="tel" name="phone" placeholder="Téléphone" required />
+        </div>
+        <input type="email" name="email" placeholder="Adresse e-mail" required />
+        <select name="care" required>
+          <option value="">Type de soin souhaité...</option>
+          <option>Soins infirmiers à domicile</option>
+          <option>Pansements simples ou complexes</option>
+          <option>Accompagnement personne âgée</option>
+          <option>Soins post-opératoires</option>
+          <option>Assistance de jour ou de nuit</option>
+          <option>Suivi maladie chronique</option>
+          <option>Autre</option>
+        </select>
+        <textarea name="message" placeholder="Décrivez brièvement votre besoin..."></textarea>
+        <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+        <div class="form-success" id="formSuccess">✓ Merci ! Je vous recontacte dans les plus brefs délais.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <div class="brand-mark" style="width:32px;height:32px;border-radius:10px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+            Soins à Domicile
+          </div>
+          <p>Infirmier diplômé, je propose des soins infirmiers à domicile avec sérieux, professionnalisme et discrétion.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Soins infirmiers</a>
+          <a href="#services">Pansements</a>
+          <a href="#services">Accompagnement</a>
+          <a href="#services">Garde de nuit</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+213000000000">+213 0 00 00 00 00</a>
+          <a href="https://wa.me/213000000000">WhatsApp</a>
+          <span>Alger, Algérie</span>
+          <span>7j/7 sur rendez-vous</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> Soins à Domicile · Infirmier diplômé d'État</div>
+        <div>Votre santé et votre confort sont ma priorité ♥</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button');
+      btn.textContent = 'Envoi en cours...';
+      setTimeout(() => {
+        btn.textContent = 'Envoyer ma demande';
+        document.getElementById('formSuccess').classList.add('show');
+        form.reset();
+        setTimeout(() => document.getElementById('formSuccess').classList.remove('show'), 4500);
+      }, 800);
+    });
+
+    // smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      });
+    });
+  </script>
+</body>
+</html>
